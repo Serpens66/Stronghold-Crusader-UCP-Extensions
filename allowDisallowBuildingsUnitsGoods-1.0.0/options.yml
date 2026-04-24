@@ -1,0 +1,622 @@
+meta:
+  version: 1.0.0
+options:
+- name: troop-groupbox-crusader
+  display: GroupBox
+  header: Allow Disallow Buildings Units Goods
+  text: Disable units, buildings, trading for goods?
+  hasHeader: true
+  children:
+  - name: normal
+    display: GroupBox
+    header: Disable Units
+    text: Want to disable units?
+    children:
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.archers
+      text: European archer
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.crossbowmen
+      text: Crossbowman
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.spearmen
+      text: Spearman
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.pikemen
+      text: Pikeman
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.macemen
+      text: Maceman
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.swordsmen
+      text: Swordsman
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.knights
+      text: Knight
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    # - url: allowDisallowBuildingsUnitsGoods.disableunits.Engineer
+      # text: Engineer
+      # display: Switch
+      # contents:
+        # type: boolean
+        # value: false
+    # - url: allowDisallowBuildingsUnitsGoods.disableunits.Monk
+      # text: Monk
+      # display: Switch
+      # contents:
+        # type: boolean
+        # value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.arabian_bows
+      text: Arab Archer
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.slaves
+      text: Slave
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.slingers
+      text: Slinger
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.assassins
+      text: Assassin
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.horse_archers
+      text: HorseArcher
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.arabian_swordsmen
+      text: Arabian Swordsman
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableunits.fire_throwers
+      text: Firethrower
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+  - name: normal
+    display: GroupBox
+    header: Disable Buildings
+    text: Want to disable buildings?
+    children:
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.BARRACKS
+      text: BARRACKS
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.MERCENARYPOST
+      text: MERCENARYPOST
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.ENGINEERSGUILD
+      text: ENGINEERSGUILD
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.TUNNELERSGUILD
+      text: TUNNELERSGUILD
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.STABLES
+      text: STABLES
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.MARKETPLACE
+      text: MARKETPLACE
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.WOODCUTTERSHUT
+      text: WOODCUTTERSHUT
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.IRONMINE
+      text: IRONMINE
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.PITCHRIG
+      text: PITCHRIG
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.QUARRY
+      text: QUARRY
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.CHAPEL
+      text: CHAPEL
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.CHURCH
+      text: CHURCH
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.CATHEDRAL
+      text: CATHEDRAL
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.APPLEFARM
+      text: APPLEFARM
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.WHEATFARM
+      text: WHEATFARM
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.DAIRYFARM
+      text: DAIRYFARM
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.HUNTERSHUT
+      text: HUNTERSHUT
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.HOPFARM
+      text: HOPFARM
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.MILL
+      text: MILL
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.BAKERY
+      text: BAKERY
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.BREWERY
+      text: BREWERY
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.INN
+      text: INN
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.FLETCHER
+      text: FLETCHER
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.POLETURNER
+      text: POLETURNER
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.TANNER
+      text: TANNER
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.BLACKSMITH
+      text: BLACKSMITH
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.ARMOURER
+      text: ARMOURER
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+  - name: siegeunits
+    display: GroupBox
+    header: Disable Siege
+    text: Want to disable siege units / defense material?
+    children:
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.FIREBALLISTA
+      text: FIREBALLISTA
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.TREBUCHET
+      text: TREBUCHET
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.BATTERINGRAM
+      text: BATTERINGRAM
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.SIEGETOWER
+      text: SIEGETOWER
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.SHIELD
+      text: SHIELD
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.CATAPULT
+      text: CATAPULT
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.OILSMELTER
+      text: OILSMELTER
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.BALLISTA
+      text: BALLISTA
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.MANGONEL
+      text: MANGONEL
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.BURNINGSTAKE
+      text: BURNINGSTAKE
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.PITCHDITCH
+      text: PITCHDITCH
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.KILLINGPIT
+      text: KILLINGPIT
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.DOGCAGE
+      text: DOGCAGE
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.MOAT
+      text: MOAT
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.DRAWBRIDGE
+      text: DRAWBRIDGE
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.TOWER1
+      text: TOWER1
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.TOWER2
+      text: TOWER2
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.TOWER3
+      text: TOWER3
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.TOWER4
+      text: TOWER4
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.TOWER5
+      text: TOWER5
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.WALL
+      text: Normal Wall
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.WOODWALL
+      text: Small Wall
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.CRENAL
+      text: Battlements
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.STAIR
+      text: STAIR
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.WELL
+      text: WELL
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.WATERPOT
+      text: WATERPOT
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.APOTHECARY
+      text: APOTHECARY
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.ALL_GOOD_THINGS
+      text: ALL_GOOD_THINGS
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablebuildings.ALL_BAD_THINGS
+      text: ALL_BAD_THINGS
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+  - name: goodsproduction
+    display: GroupBox
+    header: Disable Weapon Production
+    text: Want to disable production of Weapon?\n(if both weapons for a building is disabled, it will still produce the default! Disable the building instead, if you want to complete disable it)
+    children:
+    - url: allowDisallowBuildingsUnitsGoods.disableweaponproduction.bow
+      text: bow
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableweaponproduction.crossbow
+      text: crossbow
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableweaponproduction.spear
+      text: spear
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableweaponproduction.pike
+      text: pike
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableweaponproduction.mace
+      text: mace
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disableweaponproduction.sword
+      text: sword
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+  - name: goodstrading
+    display: GroupBox
+    header: Disable Goods Trading
+    text: Want to disable trading of goods?
+    children:
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.wood
+      text: wood
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.hops
+      text: hops
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.stone
+      text: stone
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.iron
+      text: iron
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.pitch
+      text: pitch
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.wheat
+      text: wheat
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.bread
+      text: bread
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.cheese
+      text: cheese
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.meat
+      text: meat
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.apple
+      text: apple
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.beer
+      text: beer
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.flour
+      text: flour
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.bow
+      text: bow
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.crossbow
+      text: crossbow
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.spear
+      text: spear
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.pike
+      text: pike
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.mace
+      text: mace
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.sword
+      text: sword
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.leatherarmor
+      text: leatherarmor
+      display: Switch
+      contents:
+        type: boolean
+        value: false
+    - url: allowDisallowBuildingsUnitsGoods.disablegoodstrading.ironarmor
+      text: ironarmor
+      display: Switch
+      contents:
+        type: boolean
+        value: false

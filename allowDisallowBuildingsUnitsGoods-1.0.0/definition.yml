@@ -1,0 +1,8 @@
+name: allowDisallowBuildingsUnitsGoods
+display-name: AllowDisallowBuildingsUnitsGoods
+author: Serpens66,gynt
+type: module
+version: 1.0.0
+dependencies:
+  framework: ">=3.0.7"
+  frontend: ">=1.0.15"
